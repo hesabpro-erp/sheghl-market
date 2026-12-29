@@ -1,0 +1,11 @@
+{
+  "name": "sheghl-market",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Sheghl Market - Arabic services marketplace (SSR demo)",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": { "node": ">=22" }
+}
